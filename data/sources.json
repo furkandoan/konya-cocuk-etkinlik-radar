@@ -1,0 +1,221 @@
+{
+  "sources": [
+    {
+      "name": "Konya Büyükşehir Duyurular",
+      "url": "https://www.konya.bel.tr/duyurular",
+      "type": "municipality",
+      "trust": 90,
+      "weight_multiplier": 0.7
+    },
+    {
+      "name": "Konya Etkinlik Takvimi",
+      "url": "https://www.konya.bel.tr/etkinlik",
+      "type": "event",
+      "trust": 95,
+      "weight_multiplier": 1.3
+    },
+    {
+      "name": "Kültür Sanat Konya",
+      "url": "https://www.kultursanatkonya.com/etkinlikler",
+      "type": "culture",
+      "trust": 95,
+      "weight_multiplier": 1.25
+    },
+    {
+      "name": "Konya Bilim Merkezi Etkinlikler",
+      "url": "https://konyabilimmerkezi.com/etkinlikler",
+      "type": "science",
+      "trust": 95,
+      "weight_multiplier": 1.4
+    },
+    {
+      "name": "Konya Bilim Merkezi Atölyeler",
+      "url": "https://konyabilimmerkezi.com/atolyeler",
+      "type": "science",
+      "trust": 95,
+      "weight_multiplier": 1.4
+    },
+    {
+      "name": "Konya Şehir Tiyatrosu Etkinlik Takvimi",
+      "url": "https://konyasehirtiyatrosu.com/etkinlik-takvimi",
+      "type": "theatre",
+      "trust": 95,
+      "weight_multiplier": 1.3
+    },
+    {
+      "name": "Selçuklu Kongre Merkezi - Haberler",
+      "url": "https://scckonya.com/Haberler/BasinBultenleri",
+      "type": "venue",
+      "trust": 90,
+      "weight_multiplier": 1.2
+    },
+    {
+      "name": "Selçuklu Kongre Merkezi",
+      "url": "https://scckonya.com",
+      "type": "venue",
+      "trust": 90,
+      "weight_multiplier": 1.2
+    },
+    {
+      "name": "Kulesite AVM",
+      "url": "https://www.kulesite.com/",
+      "type": "mall",
+      "trust": 80,
+      "weight_multiplier": 1.0
+    },
+    {
+      "name": "Kentplaza AVM",
+      "url": "http://www.konyakentplaza.com.tr",
+      "type": "mall",
+      "trust": 80,
+      "weight_multiplier": 1.0
+    },
+    {
+      "name": "Novaland Konya",
+      "url": "https://novaland.com.tr/tr",
+      "type": "mall",
+      "trust": 80,
+      "weight_multiplier": 1.0
+    },
+    {
+      "name": "Enntepe Mall",
+      "url": "https://enntepe.com",
+      "type": "mall",
+      "trust": 80,
+      "weight_multiplier": 1.0
+    },
+    {
+      "name": "Biletinial Konya",
+      "url": "https://biletinial.com/tr-tr/sehrineozel/konya",
+      "type": "ticket",
+      "trust": 90,
+      "weight_multiplier": 1.2
+    },
+    {
+      "name": "Bubilet Konya",
+      "url": "https://www.bubilet.com.tr/konya",
+      "type": "ticket",
+      "trust": 90,
+      "weight_multiplier": 1.2
+    },
+    {
+      "name": "Konya Kitap Günleri Çocuk",
+      "url": "https://www.konyakitapgunleri.com/cocuk/kategori_detay/6",
+      "type": "event",
+      "trust": 90,
+      "weight_multiplier": 1.2
+    },
+    {
+      "name": "KOMEK Haberler",
+      "url": "https://www.komek.org.tr/haberler",
+      "type": "course",
+      "trust": 90,
+      "weight_multiplier": 1.1
+    },
+    {
+      "name": "Kapsül Konya Duyurular",
+      "url": "https://www.kapsul.org.tr",
+      "type": "tech",
+      "trust": 90,
+      "weight_multiplier": 1.1
+    },
+    {
+      "name": "Konya Gençlik Spor Duyurular",
+      "url": "https://konya.gsb.gov.tr/Duyurular.aspx",
+      "type": "sports",
+      "trust": 85,
+      "weight_multiplier": 0.9
+    },
+    {
+      "name": "Konya İl Milli Eğitim Duyurular",
+      "url": "https://konya.meb.gov.tr/www/duyurular/kategori/2",
+      "type": "education",
+      "trust": 85,
+      "weight_multiplier": 0.85
+    },
+    {
+      "name": "Sosyal İnovasyon Ajansı",
+      "url": "https://sosyalinovasyonajansi.com/haberler/",
+      "type": "workshop",
+      "trust": 85,
+      "weight_multiplier": 1.0
+    },
+    {
+      "name": "Beyşehir Belediyesi",
+      "url": "https://www.beysehir.bel.tr/",
+      "type": "district",
+      "trust": 80,
+      "weight_multiplier": 0.85
+    },
+    {
+      "name": "Beyşehir Haberler",
+      "url": "https://www.beysehir.bel.tr/haberler",
+      "type": "district",
+      "trust": 80,
+      "weight_multiplier": 0.85
+    },
+    {
+      "name": "Seydişehir Etkinlikler",
+      "url": "https://www.seydisehir.bel.tr/etkinlikler",
+      "type": "district_event",
+      "trust": 90,
+      "weight_multiplier": 1.2
+    },
+    {
+      "name": "Seydişehir Duyurular",
+      "url": "https://www.seydisehir.bel.tr/duyurular",
+      "type": "district",
+      "trust": 85,
+      "weight_multiplier": 0.9
+    },
+    {
+      "name": "Akşehir Kültür Sanat",
+      "url": "https://www.aksehir.bel.tr/gundem/tum-duyurular-listesi/kultur-sanat-ve-sosyal-isler-mudurlugu-duyurulari",
+      "type": "district_event",
+      "trust": 90,
+      "weight_multiplier": 1.2
+    },
+    {
+      "name": "Ereğli Etkinlikler",
+      "url": "https://www.eregli.bel.tr/etkinlikler",
+      "type": "district_event",
+      "trust": 90,
+      "weight_multiplier": 1.2
+    },
+    {
+      "name": "Ebebek Kampanyalar",
+      "url": "https://www.e-bebek.com/kampanyalar",
+      "type": "campaign_auto",
+      "trust": 90,
+      "weight_multiplier": 1.25
+    },
+    {
+      "name": "Civil Kampanyalar",
+      "url": "https://www.civilim.com/kampanyalar",
+      "type": "campaign_auto",
+      "trust": 90,
+      "weight_multiplier": 1.25
+    },
+    {
+      "name": "Toyzz Shop Kampanyalar",
+      "url": "https://www.toyzzshop.com/kampanyalar",
+      "type": "campaign_auto",
+      "trust": 85,
+      "weight_multiplier": 1.15
+    },
+    {
+      "name": "Çelikkayalar Kampanyalar",
+      "url": "https://www.celikkayalaronline.com/kampanyalar",
+      "type": "campaign_auto",
+      "trust": 95,
+      "weight_multiplier": 1.35
+    },
+    {
+      "name": "Enuygun Kampanyalar",
+      "url": "https://www.enuygun.com/kampanyalar/",
+      "type": "campaign_auto",
+      "trust": 80,
+      "weight_multiplier": 1.0
+    }
+  ]
+}
